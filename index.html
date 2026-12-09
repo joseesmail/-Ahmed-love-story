@@ -6,7 +6,7 @@
     <title>حكايتنا ❤️</title>
      <style>
        body {
-         background-color: black;
+         background-color: #ffe4ec;
          color: red;
        }
        h1 {
@@ -16,9 +16,77 @@
          margin-top: 30px;
          text-shadow: 0 0 10px crimson;
           } 
+       .floating-hearts {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.floating-hearts span {
+  position: absolute;
+  bottom: -60px;
+  color: #e60026;
+  animation: float-up linear infinite;
+  opacity: 0;
+}
+
+.floating-hearts span:nth-child(1) {
+  left: 8%;
+  font-size: 22px;
+  animation-duration: 7s;
+}
+
+.floating-hearts span:nth-child(2) {
+  left: 75%;
+  font-size: 34px;
+  animation-duration: 10s;
+  animation-delay: 2s;
+}
+
+.floating-hearts span:nth-child(3) {
+  left: 42%;
+  font-size: 18px;
+  animation-duration: 8s;
+  animation-delay: 4s;
+}
+
+.floating-hearts span:nth-child(4) {
+  left: 90%;
+  font-size: 28px;
+  animation-duration: 9s;
+  animation-delay: 1s;
+}
+
+.floating-hearts span:nth-child(5) {
+  left: 23%;
+  font-size: 30px;
+  animation-duration: 11s;
+  animation-delay: 3s;
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(0) rotate(-15deg);
+    opacity: 0;
+  }
+  15% { opacity: .9; }
+  100% {
+    transform: translateY(-110vh) rotate(20deg);
+    opacity: 0;
+  }
+}
        </style>
   </head>
   <body>
+    <div class="floating-hearts" aria-hidden="true">
+  <span>♥️</span>
+  <span>♥️</span>
+  <span>♥️</span>
+  <span>♥️</span>
+  <span>♥️</span>
+    </div>
     <h1>   يوم مالدنيا ضحكتلي ♥️🫂</h1>
   </body>
 </html>
