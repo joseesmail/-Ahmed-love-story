@@ -116,6 +116,10 @@ function typeMessage() {
     if (i < message.length) {
         document.getElementById("typed-message").textContent += message.charAt(i);
         i++;
+      window.scrollTo({
+    top: document.body.scrollHeight,
+    behavior: "smooth"
+});
         setTimeout(typeMessage, 80);
     }
 }
