@@ -169,6 +169,19 @@
   width: 14%;
   max-width: 65px;
 }
+       .photo-side {
+  position: relative;
+}
+
+.photo-side::before {
+  content: "";
+  position: absolute;
+  top: 10%;
+  bottom: 10%;
+  left: 50%;
+  border-left: 2px dotted black;
+  z-index: -1;
+         }
 
 #typed-message {
   position: relative;
