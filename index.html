@@ -134,6 +134,37 @@
   padding: 12px 30px;
   font-size: 18px;
 }
+       .photo-gallery {
+  position: fixed;
+  top: 100px;
+  bottom: 15px;
+  left: 7px;
+  right: 7px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.photo-side {
+  width: 18%;
+  max-width: 95px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 6px;
+}
+
+.photo-side img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: white;
+  padding: 4px 4px 12px;
+  border: 1px solid #f5c5d5;
+  border-radius: 3px;
+  box-shadow: 0 3px 8px #0002;
+}
        </style>
   </head>
   <body>
@@ -184,5 +215,23 @@ function typeMessage() {
   }
 });
     </script>
+    
+    <div class="photo-gallery">
+  <div class="photo-side left">
+    <img src="IMG-20260305-WA0758.jpg">
+    <img src="IMG-20260306-WA0044.jpg">
+    <img src="IMG-20260306-WA0061.jpg">
+    <img src="IMG-20260406-WA0136.jpg">
+    <img src="IMG-20260703-WA0012.jpg">
+  </div>
+
+  <div class="photo-side right">
+    <img src="IMG-20260728-WA0022.jpg">
+    <img src="IMG-20260821-WA0043.jpg">
+    <img src="IMG-20260923-WA0048.jpg">
+    <img src="IMG-20261204-WA0271.jpg">
+    <img src="IMG-20261210-WA0023.jpg">
+  </div>
+    </div>
   </body>
 </html>
